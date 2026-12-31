@@ -94,3 +94,7 @@ node scripts/test-pipeline.mjs   # 需先 npm run dev；覆盖 6 类问法
 - 地图中“杭州湾新区”为功能区、非标准行政区，制图时并入慈溪市。
 - 支持 `?q=你的问题` 直接打开并生成（便于分享与自动化验证）。
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 沈屹涵
